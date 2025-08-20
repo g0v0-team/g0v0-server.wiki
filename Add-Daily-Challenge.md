@@ -1,4 +1,16 @@
-在 redis 输入以下
+## 通过工具添加
+
+设置好环境变量后通过
+
+```bash
+python tools/add_daily_challenge.py
+```
+
+根据提示输入内容完成添加
+
+## 手动添加
+
+通过 redis-cli 等外部工具连接 redis，设置如下 HashMap
 
 ```redis
 HSET daily_challenge:%Y-%m-%d beatmap <谱面id>
