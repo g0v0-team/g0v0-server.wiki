@@ -15,7 +15,8 @@ python tools/add_daily_challenge.py
 ```redis
 HSET daily_challenge:%Y-%m-%d beatmap <谱面id>
 HSET daily_challenge:%Y-%m-%d ruleset_id <游戏模式>
-HSET daily_challenge:%Y-%m-%d required_mods [额外mod，可选]
+HSET daily_challenge:%Y-%m-%d required_mods [额外必需mod，可选，默认为空]
+HSET daily_challenge:%Y-%m-%d allowed_mods [额外Freemod，可选，默认为全部（满足 `required_mods` 要求）]
 ```
 
 其中 `%Y-%m-%d` 为每日挑战应用的日期。 e.g. `2025-08-10`
