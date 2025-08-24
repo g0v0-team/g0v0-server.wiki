@@ -174,4 +174,19 @@ STORAGE_SETTINGS='{
 }'
 ```
 
+## 资源代理设置
+| 变量名 | 描述 | 默认值 |
+|--------|------|--------|
+| `ENABLE_ASSET_PROXY` | 启用资源代理 | `false` |
+| `CUSTOM_ASSET_DOMAIN` | 自定义资源域名 | `g0v0.top` |
+| `ASSET_PROXY_PREFIX` | `assets.ppy.sh` 的自定义前缀 | `assets-ppy` |
+| `AVATAR_PROXY_PREFIX` | `a.ppy.sh` 的自定义前缀 | `a-ppy` |
+| `BEATMAP_PROXY_PREFIX` | `b.ppy.sh` 的自定义前缀 | `b-ppy` |
+
+## 旁观服务器设置
+| 变量名 | 描述 | 默认值 |
+|--------|------|--------|
+| `SAVE_REPLAYS` | 是否保存回放，设置为 `1` 为启用 | `0` |
+| `REDIS_HOST` | Redis 服务器地址 | `localhost` |
+
 > **注意**: 在生产环境中，请务必更改默认的密钥和密码！
