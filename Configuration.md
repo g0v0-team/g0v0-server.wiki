@@ -25,6 +25,7 @@
 | `SERVER_URL` | 服务器 URL | `http://localhost:8000` |
 | `CORS_URLS` | 额外的 CORS 允许的域名列表 (JSON 格式) | `[]` |
 | `FRONTEND_URL` | 前端 URL，当访问从游戏打开的 URL 时会重定向到这个 URL，为空表示不重定向 | `(null)` |
+| `ENABLE_RATE_LIMIT` | 启用速率限制 | `true` |
 
 ## OAuth 设置
 | 变量名 | 描述 | 默认值 |
