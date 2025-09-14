@@ -97,6 +97,7 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `ENABLE_ALL_BEATMAP_LEADERBOARD` | 启用所有谱面的排行榜 | `false` |
 | `ENABLE_ALL_BEATMAP_PP` | 允许任何谱面获得 PP | `false` |
 | `SEASONAL_BACKGROUNDS` | 季节背景图 URL 列表 | `[]` |
+| `BEATMAP_TAG_TOP_COUNT` | 显示在结算列表的标签所需的最低票数 | `2`
 
 ## 反作弊设置
 | 变量名 | 描述 | 默认值 |
