@@ -192,5 +192,6 @@ STORAGE_SETTINGS='{
 | `REDIS_HOST` | Redis 服务器地址 | `localhost` |
 | `SHARED_INTEROP_DOMAIN` | API 服务器（即本服务）地址 | `http://localhost:8000` |
 | `SERVER_PORT` | 旁观服务器端口 | `8006` |
+| `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | `(null)` |
 
 > **注意**: 在生产环境中，请务必更改默认的密钥和密码！
