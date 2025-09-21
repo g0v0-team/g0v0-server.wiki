@@ -57,9 +57,11 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 |------|------|--------|------|
 | `LOG_LEVEL` | 日志级别 | string | `INFO` |
 
-## 邮件服务设置
+## 验证服务设置
 | 变量名 | 描述 | 类型 | 默认值 |
 |------|------|--------|------|
+| `ENABLE_TOTP_VERIFICATION` | 是否启用TOTP双因素验证 | boolean | `true` |
+| `TOTP_ISSUER` | TOTP 认证器中的发行者名称 | string / null | `null` |
 | `ENABLE_EMAIL_VERIFICATION` | 是否启用邮件验证功能 | boolean | `false` |
 | `SMTP_SERVER` | SMTP 服务器地址 | string | `localhost` |
 | `SMTP_PORT` | SMTP 服务器端口 | integer | `587` |
@@ -192,6 +194,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-09-21 11:25:27 UTC于提交 [`7b4ff1224d3ffa87f789ee2c7030104c54aef4f3`](https://github.com/GooGuTeam/g0v0-server/commit/7b4ff1224d3ffa87f789ee2c7030104c54aef4f3)
+> 上次生成：2025-09-21 11:50:27 UTC于提交 [`1527e23b4337d14e99b8ee80bfe98f9d38e5a14e`](https://github.com/GooGuTeam/g0v0-server/commit/1527e23b4337d14e99b8ee80bfe98f9d38e5a14e)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
