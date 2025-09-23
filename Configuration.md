@@ -63,6 +63,11 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `ENABLE_TOTP_VERIFICATION` | 是否启用TOTP双因素验证 | boolean | `true` |
 | `TOTP_ISSUER` | TOTP 认证器中的发行者名称 | string / null | `null` |
 | `ENABLE_EMAIL_VERIFICATION` | 是否启用邮件验证功能 | boolean | `false` |
+| `ENABLE_SMART_VERIFICATION` | 是否启用智能验证（基于客户端类型和设备信任） | boolean | `true` |
+| `ENABLE_MULTI_DEVICE_LOGIN` | 是否允许多设备同时登录 | boolean | `true` |
+| `MAX_TOKENS_PER_CLIENT` | 每个用户每个客户端的最大令牌数量 | integer | `10` |
+| `DEVICE_TRUST_DURATION_DAYS` | 设备信任持续天数 | integer | `30` |
+| `LOCATION_TRUST_DURATION_DAYS` | 位置信任持续天数 | integer | `90` |
 | `SMTP_SERVER` | SMTP 服务器地址 | string | `localhost` |
 | `SMTP_PORT` | SMTP 服务器端口 | integer | `587` |
 | `SMTP_USERNAME` | SMTP 用户名 | string | `""` |
@@ -194,6 +199,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-09-21 11:50:27 UTC于提交 [`1527e23b4337d14e99b8ee80bfe98f9d38e5a14e`](https://github.com/GooGuTeam/g0v0-server/commit/1527e23b4337d14e99b8ee80bfe98f9d38e5a14e)
+> 上次生成：2025-09-23 14:13:51 UTC于提交 [`99d6af1c1fc17e57992c648fc9cc139a3298b9bb`](https://github.com/GooGuTeam/g0v0-server/commit/99d6af1c1fc17e57992c648fc9cc139a3298b9bb)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
