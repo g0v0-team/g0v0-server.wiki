@@ -69,9 +69,6 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `ENABLE_SESSION_VERIFICATION` | 是否启用会话验证中间件 | boolean | `true` |
 | `ENABLE_MULTI_DEVICE_LOGIN` | 是否允许多设备同时登录 | boolean | `true` |
 | `MAX_TOKENS_PER_CLIENT` | 每个用户每个客户端的最大令牌数量 | integer | `10` |
-| `ENABLE_DEVICE_MANAGEMENT` | 是否启用设备管理功能 | boolean | `true` |
-| `MAX_WEB_SESSIONS` | 网页端最大同时会话数 | integer | `5` |
-| `MAX_CLIENT_SESSIONS` | 客户端最大同时会话数 | integer | `2` |
 | `DEVICE_TRUST_DURATION_DAYS` | 设备信任持续天数 | integer | `30` |
 | `LOCATION_TRUST_DURATION_DAYS` | 位置信任持续天数 | integer | `90` |
 | `SMTP_SERVER` | SMTP 服务器地址 | string | `localhost` |
@@ -103,7 +100,6 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 |------|------|--------|------|
 | `ENABLE_RX` (`ENABLE_RX`, `ENABLE_OSU_RX`) | 启用 RX mod 统计数据 | boolean | `false` |
 | `ENABLE_AP` (`ENABLE_AP`, `ENABLE_OSU_AP`) | 启用 AP mod 统计数据 | boolean | `false` |
-| `ENABLE_ALL_MODS_PP` | 启用所有 Mod 的 PP 计算 | boolean | `false` |
 | `ENABLE_SUPPORTER_FOR_ALL_USERS` | 启用所有新注册用户的支持者状态 | boolean | `false` |
 | `ENABLE_ALL_BEATMAP_LEADERBOARD` | 启用所有谱面的排行榜 | boolean | `false` |
 | `ENABLE_ALL_BEATMAP_PP` | 允许任何谱面获得 PP | boolean | `false` |
@@ -205,6 +201,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-09-26 12:40:15 UTC于提交 [`99d3f972f374e11b610a11ff5b7a21aa220ec0e0`](https://github.com/GooGuTeam/g0v0-server/commit/99d3f972f374e11b610a11ff5b7a21aa220ec0e0)
+> 上次生成：2025-09-30 12:47:26 UTC于提交 [`860ebe9fa96ab289ac5b257e906890d273a1cfa4`](https://github.com/GooGuTeam/g0v0-server/commit/860ebe9fa96ab289ac5b257e906890d273a1cfa4)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
