@@ -105,6 +105,7 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `ENABLE_ALL_BEATMAP_PP` | 允许任何谱面获得 PP | boolean | `false` |
 | `SEASONAL_BACKGROUNDS` | 季节背景图 URL 列表 | array[string] | `[]` |
 | `BEATMAP_TAG_TOP_COUNT` | 显示在结算列表的标签所需的最低票数 | integer | `2` |
+| `OLD_SCORE_PROCESSING_MODE` | 旧成绩处理模式<br/>strict: 删除所有相关的成绩、pp、统计信息、回放<br/>normal: 删除 pp 和排行榜成绩 | enum(strict, normal) | `normal` |
 
 ## 缓存设置
 
@@ -201,6 +202,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-09-30 12:47:26 UTC于提交 [`860ebe9fa96ab289ac5b257e906890d273a1cfa4`](https://github.com/GooGuTeam/g0v0-server/commit/860ebe9fa96ab289ac5b257e906890d273a1cfa4)
+> 上次生成：2025-10-02 05:36:25 UTC于提交 [`3f6776847e8b259d81195139661749127119ae51`](https://github.com/GooGuTeam/g0v0-server/commit/3f6776847e8b259d81195139661749127119ae51)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
