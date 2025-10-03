@@ -16,6 +16,7 @@
 | `JWT_SECRET_KEY` | JWT 签名密钥 | string | `your_jwt_secret_here` |
 | `JWT_ALGORITHM` | JWT 算法 | string | `HS256` |
 | `ACCESS_TOKEN_EXPIRE_MINUTES` | 访问令牌过期时间（分钟） | integer | `1440` |
+| `REFRESH_TOKEN_EXPIRE_MINUTES` | 刷新令牌过期时间（分钟） | integer | `21600` |
 | `JWT_AUDIENCE` | JWT 受众 | string | `5` |
 | `JWT_ISSUER` | JWT 签发者 | string / null | `null` |
 
@@ -70,7 +71,6 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `ENABLE_MULTI_DEVICE_LOGIN` | 是否允许多设备同时登录 | boolean | `true` |
 | `MAX_TOKENS_PER_CLIENT` | 每个用户每个客户端的最大令牌数量 | integer | `10` |
 | `DEVICE_TRUST_DURATION_DAYS` | 设备信任持续天数 | integer | `30` |
-| `LOCATION_TRUST_DURATION_DAYS` | 位置信任持续天数 | integer | `90` |
 | `SMTP_SERVER` | SMTP 服务器地址 | string | `localhost` |
 | `SMTP_PORT` | SMTP 服务器端口 | integer | `587` |
 | `SMTP_USERNAME` | SMTP 用户名 | string | `""` |
@@ -202,6 +202,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-10-02 05:36:25 UTC于提交 [`3f6776847e8b259d81195139661749127119ae51`](https://github.com/GooGuTeam/g0v0-server/commit/3f6776847e8b259d81195139661749127119ae51)
+> 上次生成：2025-10-03 03:27:04 UTC于提交 [`40670c094b163d8fb42e2a7a5bb2c8168d076e2f`](https://github.com/GooGuTeam/g0v0-server/commit/40670c094b163d8fb42e2a7a5bb2c8168d076e2f)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
