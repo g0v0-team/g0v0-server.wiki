@@ -8,7 +8,7 @@
 | `MYSQL_USER` | MySQL 用户名 | string | `osu_api` |
 | `MYSQL_PASSWORD` | MySQL 密码 | string | `password` |
 | `MYSQL_ROOT_PASSWORD` | MySQL root 密码 | string | `password` |
-| `REDIS_URL` | Redis 连接 URL | string | `redis://127.0.0.1:6379/0` |
+| `REDIS_URL` | Redis 连接 URL | string | `redis://127.0.0.1:6379` |
 
 ## JWT 设置
 | 变量名 | 描述 | 类型 | 默认值 |
@@ -39,12 +39,6 @@
 | `FRONTEND_URL` | 前端 URL，当访问从游戏打开的 URL 时会重定向到这个 URL，为空表示不重定向 | string (url) / null | `null` |
 | `ENABLE_RATE_LIMIT` | 是否启用速率限制 | boolean | `true` |
 
-## SignalR 服务器设置
-| 变量名 | 描述 | 类型 | 默认值 |
-|------|------|--------|------|
-| `SIGNALR_NEGOTIATE_TIMEOUT` | SignalR 协商超时时间（秒） | integer | `30` |
-| `SIGNALR_PING_INTERVAL` | SignalR ping 间隔（秒） | integer | `15` |
-
 ## Fetcher 设置
 Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAuth 2.0 认证
 | 变量名 | 描述 | 类型 | 默认值 |
@@ -66,7 +60,6 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `TOTP_SERVICE_NAME` | TOTP 认证器中显示的服务名称 | string | `g0v0! Lazer Server` |
 | `TOTP_USE_USERNAME_IN_LABEL` | 在TOTP标签中使用用户名而不是邮箱 | boolean | `true` |
 | `ENABLE_EMAIL_VERIFICATION` | 是否启用邮件验证功能 | boolean | `false` |
-| `ENABLE_SMART_VERIFICATION` | 是否启用智能验证（基于客户端类型和设备信任） | boolean | `true` |
 | `ENABLE_SESSION_VERIFICATION` | 是否启用会话验证中间件 | boolean | `true` |
 | `ENABLE_MULTI_DEVICE_LOGIN` | 是否允许多设备同时登录 | boolean | `true` |
 | `MAX_TOKENS_PER_CLIENT` | 每个用户每个客户端的最大令牌数量 | integer | `10` |
@@ -114,6 +107,7 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 |------|------|--------|------|
 | `ENABLE_BEATMAP_PRELOAD` | 启用谱面缓存预加载 | boolean | `true` |
 | `BEATMAP_CACHE_EXPIRE_HOURS` | 谱面缓存过期时间（小时） | integer | `24` |
+| `BEATMAPSET_CACHE_EXPIRE_SECONDS` | Beatmapset 缓存过期时间（秒） | integer | `3600` |
 
 ### 排行榜缓存
 | 变量名 | 描述 | 类型 | 默认值 |
@@ -132,7 +126,6 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `USER_SCORES_CACHE_EXPIRE_SECONDS` | 用户成绩缓存过期时间（秒） | integer | `60` |
 | `USER_BEATMAPSETS_CACHE_EXPIRE_SECONDS` | 用户谱面集缓存过期时间（秒） | integer | `600` |
 | `USER_CACHE_MAX_PRELOAD_USERS` | 最多预加载的用户数量 | integer | `200` |
-| `USER_CACHE_CONCURRENT_LIMIT` | 并发缓存用户的限制 | integer | `10` |
 
 ## 资源代理设置
 | 变量名 | 描述 | 类型 | 默认值 |
@@ -202,6 +195,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-10-03 03:27:04 UTC于提交 [`40670c094b163d8fb42e2a7a5bb2c8168d076e2f`](https://github.com/GooGuTeam/g0v0-server/commit/40670c094b163d8fb42e2a7a5bb2c8168d076e2f)
+> 上次生成：2025-10-04 08:37:54 UTC于提交 [`96d96ddcd31cb5d6cef9303e9d304516e58ad24a`](https://github.com/GooGuTeam/g0v0-server/commit/96d96ddcd31cb5d6cef9303e9d304516e58ad24a)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
