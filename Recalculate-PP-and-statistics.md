@@ -1,4 +1,4 @@
-使用 `tools/recalculate.py`
+Use `tools/recalculate.py`
 
 ```
 usage: recalculate.py [-h] [--user-id USER_IDS] [--mode MODES] [--mod MODS] [--beatmap-id BEATMAP_IDS] [--beatmapset-id BEATMAPSET_IDS] [--dry-run] [--concurrency CONCURRENCY] [--all]
