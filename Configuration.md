@@ -136,6 +136,12 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `AVATAR_PROXY_PREFIX` | a.ppy.sh 的自定义前缀 | string | `a-ppy` |
 | `BEATMAP_PROXY_PREFIX` | b.ppy.sh 的自定义前缀 | string | `b-ppy` |
 
+## 谱面同步设置
+| 变量名 | 描述 | 类型 | 默认值 |
+|------|------|--------|------|
+| `ENABLE_AUTO_BEATMAP_SYNC` | 启用自动谱面同步 | boolean | `false` |
+| `BEATMAP_SYNC_INTERVAL_MINUTES` | 自动谱面同步间隔（分钟） | integer | `60` |
+
 ## 反作弊设置
 | 变量名 | 描述 | 类型 | 默认值 |
 |------|------|--------|------|
@@ -195,6 +201,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-10-04 08:37:54 UTC于提交 [`96d96ddcd31cb5d6cef9303e9d304516e58ad24a`](https://github.com/GooGuTeam/g0v0-server/commit/96d96ddcd31cb5d6cef9303e9d304516e58ad24a)
+> 上次生成：2025-10-05 03:49:32 UTC于提交 [`d19f82df80e529f88fbed762c28aaea127cfe2ac`](https://github.com/GooGuTeam/g0v0-server/commit/d19f82df80e529f88fbed762c28aaea127cfe2ac)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
