@@ -147,6 +147,7 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 |------|------|--------|------|
 | `SUSPICIOUS_SCORE_CHECK` | 启用可疑分数检查（star>25&acc<80 或 pp>3000） | boolean | `true` |
 | `BANNED_NAME` | 禁止使用的用户名列表 | array[string] | `["mrekk", "vaxei", "btmc", "cookiezi", "peppy", "saragi", "chocomint"]` |
+| `ALLOW_DELETE_SCORES` | 允许用户删除自己的成绩 | boolean | `false` |
 
 ## 存储服务设置
 用于存储回放文件、头像等静态资源。
@@ -201,6 +202,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-10-05 03:49:32 UTC于提交 [`d19f82df80e529f88fbed762c28aaea127cfe2ac`](https://github.com/GooGuTeam/g0v0-server/commit/d19f82df80e529f88fbed762c28aaea127cfe2ac)
+> 上次生成：2025-10-06 03:10:38 UTC于提交 [`febc1d761f96d82a06b314a760e928043a44d07a`](https://github.com/GooGuTeam/g0v0-server/commit/febc1d761f96d82a06b314a760e928043a44d07a)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
