@@ -59,17 +59,23 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `TOTP_ISSUER` | TOTP 认证器中的发行者名称 | string / null | `null` |
 | `TOTP_SERVICE_NAME` | TOTP 认证器中显示的服务名称 | string | `g0v0! Lazer Server` |
 | `TOTP_USE_USERNAME_IN_LABEL` | 在TOTP标签中使用用户名而不是邮箱 | boolean | `true` |
+| `ENABLE_TURNSTILE_VERIFICATION` | 是否启用 Cloudflare Turnstile 验证（仅对非 osu! 客户端） | boolean | `false` |
+| `TURNSTILE_SECRET_KEY` | Cloudflare Turnstile Secret Key | string | `""` |
+| `TURNSTILE_DEV_MODE` | Turnstile 开发模式（跳过验证，用于本地开发） | boolean | `false` |
 | `ENABLE_EMAIL_VERIFICATION` | 是否启用邮件验证功能 | boolean | `false` |
 | `ENABLE_SESSION_VERIFICATION` | 是否启用会话验证中间件 | boolean | `true` |
 | `ENABLE_MULTI_DEVICE_LOGIN` | 是否允许多设备同时登录 | boolean | `true` |
 | `MAX_TOKENS_PER_CLIENT` | 每个用户每个客户端的最大令牌数量 | integer | `10` |
 | `DEVICE_TRUST_DURATION_DAYS` | 设备信任持续天数 | integer | `30` |
+| `EMAIL_PROVIDER` | 邮件发送提供商：smtp（SMTP）或 mailersend（MailerSend） | enum(smtp, mailersend) | `smtp` |
 | `SMTP_SERVER` | SMTP 服务器地址 | string | `localhost` |
 | `SMTP_PORT` | SMTP 服务器端口 | integer | `587` |
 | `SMTP_USERNAME` | SMTP 用户名 | string | `""` |
 | `SMTP_PASSWORD` | SMTP 密码 | string | `""` |
 | `FROM_EMAIL` | 发件人邮箱 | string | `noreply@example.com` |
 | `FROM_NAME` | 发件人名称 | string | `osu! server` |
+| `MAILERSEND_API_KEY` | MailerSend API Key | string | `""` |
+| `MAILERSEND_FROM_EMAIL` | MailerSend 发件人邮箱（需要在 MailerSend 中验证） | string | `""` |
 
 ## 监控设置
 配置应用的监控选项，如 Sentry 和 New Relic。
@@ -99,6 +105,29 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `SEASONAL_BACKGROUNDS` | 季节背景图 URL 列表 | array[string] | `[]` |
 | `BEATMAP_TAG_TOP_COUNT` | 显示在结算列表的标签所需的最低票数 | integer | `2` |
 | `OLD_SCORE_PROCESSING_MODE` | 旧成绩处理模式<br/>strict: 删除所有相关的成绩、pp、统计信息、回放<br/>normal: 删除 pp 和排行榜成绩 | enum(strict, normal) | `normal` |
+
+## 表现计算设置
+配置表现分计算器及其参数。
+
+### rosu-pp-py (默认)
+
+```bash
+CALCULATOR="rosu"
+CALCULATOR_CONFIG='{}'
+```
+
+### [osu-performance-server](https://github.com/GooGuTeam/osu-performance-server)
+
+```bash
+CALCULATOR="performance_server"
+CALCULATOR_CONFIG='{
+    "server_url": "http://localhost:5225"
+}'
+
+| 变量名 | 描述 | 类型 | 默认值 |
+|------|------|--------|------|
+| `CALCULATOR` | 表现分计算器 | enum(rosu, performance_server) | `rosu` |
+| `CALCULATOR_CONFIG` | 表现分计算器配置 (JSON 格式)，具体配置项请参考上方 | object[string, any] | `{}` |
 
 ## 缓存设置
 
@@ -145,7 +174,7 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 ## 反作弊设置
 | 变量名 | 描述 | 类型 | 默认值 |
 |------|------|--------|------|
-| `SUSPICIOUS_SCORE_CHECK` | 启用可疑分数检查（star>25&acc<80 或 pp>3000） | boolean | `true` |
+| `SUSPICIOUS_SCORE_CHECK` | 启用可疑分数检查（pp>3000） | boolean | `true` |
 | `BANNED_NAME` | 禁止使用的用户名列表 | array[string] | `["mrekk", "vaxei", "btmc", "cookiezi", "peppy", "saragi", "chocomint"]` |
 | `ALLOW_DELETE_SCORES` | 允许用户删除自己的成绩 | boolean | `false` |
 
@@ -202,6 +231,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-10-06 03:10:38 UTC于提交 [`febc1d761f96d82a06b314a760e928043a44d07a`](https://github.com/GooGuTeam/g0v0-server/commit/febc1d761f96d82a06b314a760e928043a44d07a)
+> 上次生成：2025-10-18 11:11:16 UTC 于提交 [`8790ccad649ba4d621ab3a942302ead2b85955e6`](https://github.com/GooGuTeam/g0v0-server/commit/8790ccad649ba4d621ab3a942302ead2b85955e6)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
