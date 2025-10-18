@@ -123,6 +123,7 @@ CALCULATOR="performance_server"
 CALCULATOR_CONFIG='{
     "server_url": "http://localhost:5225"
 }'
+```
 
 | 变量名 | 描述 | 类型 | 默认值 |
 |------|------|--------|------|
@@ -231,6 +232,6 @@ STORAGE_SETTINGS='{
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
 
 
-> 上次生成：2025-10-18 11:11:16 UTC 于提交 [`8790ccad649ba4d621ab3a942302ead2b85955e6`](https://github.com/GooGuTeam/g0v0-server/commit/8790ccad649ba4d621ab3a942302ead2b85955e6)
+> 上次生成：2025-10-18 11:13:21 UTC 于提交 [`b180d3f39d5cc3a7b54de3f394328d198c3dbaeb`](https://github.com/GooGuTeam/g0v0-server/commit/b180d3f39d5cc3a7b54de3f394328d198c3dbaeb)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
