@@ -240,6 +240,6 @@ STORAGE_SETTINGS='{
 | `MATCHMAKING_POOL_SIZE` | 每个匹配房间的谱面数量 | integer | 50 |
 
 
-> 上次生成：2025-10-18 16:08:32 UTC 于提交 [`965c96d0b20317531518829ee82773310b291c06`](https://github.com/GooGuTeam/g0v0-server/commit/965c96d0b20317531518829ee82773310b291c06)
+> 上次生成：2025-10-25 11:11:16 UTC 于提交 [`2c81e227497d76ce5f8d2a3da12bad4ee0e16fa4`](https://github.com/GooGuTeam/g0v0-server/commit/2c81e227497d76ce5f8d2a3da12bad4ee0e16fa4)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
