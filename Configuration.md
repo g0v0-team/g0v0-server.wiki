@@ -45,7 +45,6 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 |------|------|--------|------|
 | `FETCHER_CLIENT_ID` | Fetcher 客户端 ID | string | `""` |
 | `FETCHER_CLIENT_SECRET` | Fetcher 客户端密钥 | string | `""` |
-| `FETCHER_SCOPES` | Fetcher 权限范围，以逗号分隔每个权限 | array[string] | `["public"]` |
 
 ## 日志设置
 | 变量名 | 描述 | 类型 | 默认值 |
@@ -240,6 +239,6 @@ STORAGE_SETTINGS='{
 | `MATCHMAKING_POOL_SIZE` | 每个匹配房间的谱面数量 | integer | 50 |
 
 
-> 上次生成：2025-10-25 11:11:16 UTC 于提交 [`2c81e227497d76ce5f8d2a3da12bad4ee0e16fa4`](https://github.com/GooGuTeam/g0v0-server/commit/2c81e227497d76ce5f8d2a3da12bad4ee0e16fa4)
+> 上次生成：2025-10-25 12:02:12 UTC 于提交 [`8f4a9d5fed6a508b3f3682f1ef8885f4e4d8db0d`](https://github.com/GooGuTeam/g0v0-server/commit/8f4a9d5fed6a508b3f3682f1ef8885f4e4d8db0d)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
