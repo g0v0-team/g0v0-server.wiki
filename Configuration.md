@@ -128,6 +128,7 @@ CALCULATOR_CONFIG='{
 |------|------|--------|------|
 | `CALCULATOR` | 表现分计算器 | enum(rosu, performance_server) | `rosu` |
 | `CALCULATOR_CONFIG` | 表现分计算器配置 (JSON 格式)，具体配置项请参考上方 | object[string, any] | `{}` |
+| `FALLBACK_NO_CALCULATOR_PP` | 当计算器不支持某个模式时，使用简化的 pp 计算方法作为后备 | boolean | `false` |
 
 ## 缓存设置
 
@@ -177,6 +178,7 @@ CALCULATOR_CONFIG='{
 | `SUSPICIOUS_SCORE_CHECK` | 启用可疑分数检查（pp>3000） | boolean | `true` |
 | `BANNED_NAME` | 禁止使用的用户名列表 | array[string] | `["mrekk", "vaxei", "btmc", "cookiezi", "peppy", "saragi", "chocomint"]` |
 | `ALLOW_DELETE_SCORES` | 允许用户删除自己的成绩 | boolean | `false` |
+| `CHECK_RULESET_VERSION` | 检查自定义 ruleset 版本 | boolean | `true` |
 
 ## 存储服务设置
 用于存储回放文件、头像等静态资源。
@@ -239,6 +241,6 @@ STORAGE_SETTINGS='{
 | `MATCHMAKING_POOL_SIZE` | 每个匹配房间的谱面数量 | integer | 50 |
 
 
-> 上次生成：2025-10-25 12:02:12 UTC 于提交 [`8f4a9d5fed6a508b3f3682f1ef8885f4e4d8db0d`](https://github.com/GooGuTeam/g0v0-server/commit/8f4a9d5fed6a508b3f3682f1ef8885f4e4d8db0d)
+> 上次生成：2025-10-26 13:11:03 UTC 于提交 [`33f321952d0ee9a6a1928c2680fcc0aec6e67de8`](https://github.com/GooGuTeam/g0v0-server/commit/33f321952d0ee9a6a1928c2680fcc0aec6e67de8)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
