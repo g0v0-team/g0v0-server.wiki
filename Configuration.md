@@ -104,6 +104,7 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 | `SEASONAL_BACKGROUNDS` | 季节背景图 URL 列表 | array[string] | `[]` |
 | `BEATMAP_TAG_TOP_COUNT` | 显示在结算列表的标签所需的最低票数 | integer | `2` |
 | `OLD_SCORE_PROCESSING_MODE` | 旧成绩处理模式<br/>strict: 删除所有相关的成绩、pp、统计信息、回放<br/>normal: 删除 pp 和排行榜成绩 | enum(strict, normal) | `normal` |
+| `SCORING_MODE` | 分数计算模式：standardised（标准化）或 classic（经典） | enum(standardised, classic) | `standardised` |
 
 ## 表现计算设置
 配置表现分计算器及其参数。
@@ -231,16 +232,14 @@ STORAGE_SETTINGS='{
 | `SHARED_INTEROP_DOMAIN` | API 服务器（即本服务）地址 | string (url) | `http://localhost:8000` |
 | `SERVER_PORT` | 旁观服务器端口 | integer | `8006` |
 | `SP_SENTRY_DSN` | 旁观服务器的 Sentry DSN | string | `null` |
-| `MATCHMAKING_ROOM_SIZE` | 匹配对战房间大小，设置为 `0` 将允许满足任何房间大小 | integer | 8 |
 | `MATCHMAKING_ROOM_ROUNDS` | 匹配对战房间的回合数 | integer | 5 |
 | `MATCHMAKING_ALLOW_SKIP` | 是否允许用户跳过匹配阶段 | boolean | false |
 | `MATCHMAKING_LOBBY_UPDATE_RATE` | 更新匹配大厅的频率（以秒为单位） | integer | 5 |
 | `MATCHMAKING_QUEUE_UPDATE_RATE` | 更新匹配队列的频率（以秒为单位） | integer | 1 |
-| `MATCHMAKING_RATING_INITIAL_RADIUS` | 初始 ELO 搜索半径 | integer | 20 |
-| `MATCHMAKING_RATING_RADIUS_INCREASE_TIME` | 每次翻倍 ELO 搜索半径之前的时间（以秒为单位） | integer | 15 |
+| `MATCHMAKING_QUEUE_BAN_DURATION` | 玩家拒绝邀请后暂时禁止进入匹配队列的时间（以秒为单位） | integer | 60 |
 | `MATCHMAKING_POOL_SIZE` | 每个匹配房间的谱面数量 | integer | 50 |
 
 
-> 上次生成：2025-10-26 13:11:03 UTC 于提交 [`33f321952d0ee9a6a1928c2680fcc0aec6e67de8`](https://github.com/GooGuTeam/g0v0-server/commit/33f321952d0ee9a6a1928c2680fcc0aec6e67de8)
+> 上次生成：2025-11-08 13:10:00 UTC 于提交 [`293e57aea39933fb2e0531d4d6200fcc7e05bc61`](https://github.com/GooGuTeam/g0v0-server/commit/293e57aea39933fb2e0531d4d6200fcc7e05bc61)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
