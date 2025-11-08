@@ -109,14 +109,7 @@ Fetcher 用于从 osu! 官方 API 获取数据，使用 osu! 官方 API 的 OAut
 ## 表现计算设置
 配置表现分计算器及其参数。
 
-### rosu-pp-py (默认)
-
-```bash
-CALCULATOR="rosu"
-CALCULATOR_CONFIG='{}'
-```
-
-### [osu-performance-server](https://github.com/GooGuTeam/osu-performance-server)
+### [osu-performance-server](https://github.com/GooGuTeam/osu-performance-server) (默认)
 
 ```bash
 CALCULATOR="performance_server"
@@ -125,10 +118,17 @@ CALCULATOR_CONFIG='{
 }'
 ```
 
+### rosu-pp-py
+
+```bash
+CALCULATOR="rosu"
+CALCULATOR_CONFIG='{}'
+```
+
 | 变量名 | 描述 | 类型 | 默认值 |
 |------|------|--------|------|
-| `CALCULATOR` | 表现分计算器 | enum(rosu, performance_server) | `rosu` |
-| `CALCULATOR_CONFIG` | 表现分计算器配置 (JSON 格式)，具体配置项请参考上方 | object[string, any] | `{}` |
+| `CALCULATOR` | 表现分计算器 | enum(rosu, performance_server) | `performance_server` |
+| `CALCULATOR_CONFIG` | 表现分计算器配置 (JSON 格式)，具体配置项请参考上方 | object[string, any] | `{"server_url": "http://localhost:5225"}` |
 | `FALLBACK_NO_CALCULATOR_PP` | 当计算器不支持某个模式时，使用简化的 pp 计算方法作为后备 | boolean | `false` |
 
 ## 缓存设置
@@ -240,6 +240,6 @@ STORAGE_SETTINGS='{
 | `MATCHMAKING_POOL_SIZE` | 每个匹配房间的谱面数量 | integer | 50 |
 
 
-> 上次生成：2025-11-08 13:10:00 UTC 于提交 [`293e57aea39933fb2e0531d4d6200fcc7e05bc61`](https://github.com/GooGuTeam/g0v0-server/commit/293e57aea39933fb2e0531d4d6200fcc7e05bc61)
+> 上次生成：2025-11-08 17:59:23 UTC 于提交 [`0be3e903d4de73fcb593fa758e37f5aceb679f4f`](https://github.com/GooGuTeam/g0v0-server/commit/0be3e903d4de73fcb593fa758e37f5aceb679f4f)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
