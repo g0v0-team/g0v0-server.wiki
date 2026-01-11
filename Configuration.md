@@ -180,6 +180,8 @@ CALCULATOR_CONFIG='{}'
 | `BANNED_NAME` | 禁止使用的用户名列表 | array[string] | `["mrekk", "vaxei", "btmc", "cookiezi", "peppy", "saragi", "chocomint"]` |
 | `ALLOW_DELETE_SCORES` | 允许用户删除自己的成绩 | boolean | `false` |
 | `CHECK_RULESET_VERSION` | 检查自定义 ruleset 版本 | boolean | `true` |
+| `CHECK_CLIENT_VERSION` | 检查客户端版本 | boolean | `true` |
+| `CLIENT_VERSION_URLS` | 客户端版本列表 URL, 查看 https://github.com/GooGuTeam/g0v0-client-versions 来添加你自己的客户端 | array[string] | `["https://raw.githubusercontent.com/GooGuTeam/g0v0-client-versions/main/version_list.json"]` |
 
 ## 存储服务设置
 用于存储回放文件、头像等静态资源。
@@ -240,6 +242,6 @@ STORAGE_SETTINGS='{
 | `MATCHMAKING_POOL_SIZE` | 每个匹配房间的谱面数量 | integer | 50 |
 
 
-> 上次生成：2025-11-08 17:59:23 UTC 于提交 [`0be3e903d4de73fcb593fa758e37f5aceb679f4f`](https://github.com/GooGuTeam/g0v0-server/commit/0be3e903d4de73fcb593fa758e37f5aceb679f4f)
+> 上次生成：2026-01-11 08:30:41 UTC 于提交 [`8923d714a7d40df07bb885f4084ff610c81b018b`](https://github.com/GooGuTeam/g0v0-server/commit/8923d714a7d40df07bb885f4084ff610c81b018b)
 
 > **注意: 在生产环境中，请务必更改默认的密钥和密码！**
